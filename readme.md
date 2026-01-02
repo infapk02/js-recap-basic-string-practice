@@ -75,17 +75,9 @@ Capitalizes the **first letter of every word** in a sentence using:
 
 ---
 
-## 🚀 Future Plans
-
-- Practice more string methods (`replace`, `regex`, `trim`)
-- Convert these tasks into reusable functions
-- Solve real-world text processing problems
-
----
-
 ## 🧑‍💻 Author
 
-Infa Pramanik
+**Infa Pramanik**
 
 ---
 
